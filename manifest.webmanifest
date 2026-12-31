@@ -1,0 +1,11 @@
+{
+ "id":"/","name":"Семейный клуб • Новогодняя игра","short_name":"Знатоки",
+ "description":"Семейная викторина с волчком и тринадцатью конвертами.",
+ "lang":"ru","start_url":"/","scope":"/","display":"standalone","orientation":"landscape",
+ "theme_color":"#103470","background_color":"#103470","prefer_related_applications":false,
+ "icons":[
+ {"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+ {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+ {"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+ ]
+}
